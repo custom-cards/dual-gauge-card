@@ -67,14 +67,11 @@ class DualGaugeCard extends HTMLElement {
       this.config.outer.colors.sort((a, b) => a.value < b.value ? 1 : -1);
     }
     
-    if (!this.config.fontsize) { 
-      this.config.fontsize = 20; 
+    if (this.config.fontsize && !this.config.outer.fontsize) {
+      this.config.outer.fontsize = this.config.fontsize;
     }
-    if (!this.config.outer.fontsize) { 
-      this.config.outer.fontsize = this.config.fontsize; 
-    } 
-    if (!this.config.inner.fontsize) { 
-      this.config.inner.fontsize = this.config.fontsize; 
+    if (this.config.fontsize && !this.config.inner.fontsize) {
+      this.config.inner.fontsize = this.config.fontsize;
     }
   }
 
@@ -297,8 +294,8 @@ class DualGaugeCard extends HTMLElement {
         --title-font-size: calc(var(--gauge-card-width) / 14);
         --label-font-size: calc(var(--gauge-card-width) / 20);
         
-        --outer-font-size: var(--outer-font-size); 
-        --inner-font-size: var(--inner-font-size);
+        --outer-font-size: calc(var(--gauge-card-width) / 15);
+        --inner-font-size: calc(var(--gauge-card-width) / 15);
 
         width: var(--gauge-card-width);
         padding: 16px;
