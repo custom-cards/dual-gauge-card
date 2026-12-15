@@ -1,5 +1,7 @@
 # Dual gauge card
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=dual-gauge-card&category=plugin)
+
 > [!IMPORTANT]
 > **Looking for new maintainer!**
 > 
@@ -19,6 +21,8 @@ Two gauges in one, built mostly with CSS.
 Heavily inspired by [ciotlosm's gauge-card](https://github.com/ciotlosm/custom-lovelace/), but completly written
 from scratch.
 
+<!-- ha-marketplace:exclude-start -->
+
 ## Installation
 
 Use [HACS](https://github.com/custom-components/hacs) (recommended)
@@ -31,6 +35,8 @@ In your ui-lovelace.yaml add this:
 ```
 
 If you don't use HACS please change the url accordingly.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Config
 
